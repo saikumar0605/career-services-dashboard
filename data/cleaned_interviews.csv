@@ -1,0 +1,503 @@
+Mongo,Organisation,Company_Normalized,Role,Domain,Round1_Questions,Round2_Questions,Round3_Questions,Round4_Questions,Total_Questions
+1,Moksha Digital,mokshadigital,Developer/ PACS Developers,FSD,"Tell me about your self ? (Comms )
+Explain me about your projects ? (Domain / Technical )
+Time and Space Complexity with real world examples ? (Domain / Technical )
+What tech stack have you used for your projects ? (Domain / Technical )
+Why have you used the specfic tech stack for your projects ? (Domain / Technical )
+Tell me about your family a little bit ? (Comms )","What Projects have you worked on , along with tech stack used ? (Domain / Technical )
+Coding questions based on scenario ( bucket and water question ) (Domain / Technical )
+Family background related questions (Comms )
+Few any certifications related questions (Domain / Technical )",,,10
+2,IQVIA,iqvia,Mern Stack Role,FSD,"MCQ React.js Related Questions 15 to 20 questions (Domain / Technical )
+Jest Library related questions (Domain / Technical )","How will you optimize Amazon search bar ( using debouncing ) (Domain / Technical )
+DSA - Array , oops related 2 questions ( how to flatten an array) (Domain / Technical )
+JS output related questions :  15 to 20 (Domain / Technical )
+Asynchronous Javascript related questions (Domain / Technical )
+What is Event loop ? (Domain / Technical )
+What are React hooks ? (Domain / Technical )
+use effect syntax ? (Domain / Technical )
+use ref , why we use it (Domain / Technical )
+use context hook , why we use it ? (Domain / Technical )
+How provider works ? (Domain / Technical )
+What is redux ? (Domain / Technical )
+How redux works ? (Domain / Technical )
+Dispatcher hook ? (Domain / Technical )
+Back end
+What are Jwt tokens ? How we use them (Domain / Technical )
+What are micro services  and monolithic architecture ? and there difference's (Domain / Technical )
+Tail wind css : How we use flex class in tailwind css (Domain / Technical )",,,19
+3,Webisdom,webisdom,Python & AI,ML,"What is supervisied and un-supervisied learning ? (Domain / Technical )
+Define AI and ML ? (Domain / Technical )
+What are different types of Data types and Data Structures ? (Domain / Technical )
+Tell me about IS Operator ? (Domain / Technical )
+Tell me about Logical Operators and where we use it ? (Domain / Technical )
+Tell me about your self ? (Comms )
+What all projects you have worked on ? (Domain / Technical )
+What was your role in those projects ? (Domain / Technical )
+What technology have you used in those projects ? (Domain / Technical )
+What is React and why we use it mostly ? (Domain / Technical )
+Simple HTML and CSS questions ? (Domain / Technical )
+What is Type casting in Java Script ? (Domain / Technical )
+What is node.js ? and why we use it mostly ? (Domain / Technical )
+What is a data base ? (Domain / Technical )
+What is the difference between my-sql and no-sql ? (Domain / Technical )","Prepare a python based web scraping tool , that can (Domain / Technical )
+1. Scare data from a website
+2. Store data in a CSV file
+3. Perform basic data cleaning
+4. use a simple user interface
+5. You can use python libraries for this task",,,21
+4,Codetru,codetru,Python & AI,Data Analyst,"Tell me about yourself ? (Comms )
+What projects have you worked on ? (Domain / Technical )
+What certifications have you done ? (Domain / Technical )
+What all programming languages you know ? (Domain / Technical )
+What all libraries have you used on your projects ? (Domain / Technical )
+What all challenges have you faced in your project ? (Domain / Technical )
+How did you resolved the challenges for your project ? (Domain / Technical )","Questions related to your project – be ready to explain your project in detail. (Domain / Technical )
+Questions about the tech stack you have used in your project. (Domain / Technical )
+Conceptual questions on topics like NLP, ML, Lemmatization, Stemming, and logic questions such as Prime Number Code. (Domain / Technical )
+One coding question (ranging from basic to medium level difficulty). (Domain / Technical )
+SQL questions – basic to intermediate queries, joins, and concepts might be asked. (Domain / Technical )
+Questions like ""Explain RAG (Retrieval-Augmented Generation) and why we use it?"" (Domain / Technical )",,,13
+5,Lumberfi,lumberfi,Java Developer,FSD,"Tell me about yourself and how you are relevant for the job role ? (Comms )
+Can you describe a specific situation technical project , where you might have used java to solve a problem , detailing your contribution , and the tools which you may have used for development ? (Domain / Technical )
+Explain about the design patterns for the project you have worked on ? (Comms )
+How you handled the technical challenges in your project ? (Comms )
+How did you implement the MVC architecture in your project ? (Domain / Technical )
+What challenges have you used while implementing the MVC architecture ? (Domain / Technical )
+Explain the unique features of your project ? (Domain / Technical )
+How did you use the AI to enhane your project and what challenges have you faced during that time ? (Domain / Technical )
+How did you improve the accuracy using the model for the users ? (Domain / Technical )
+What tools and analysis methods  have you used for your project ? (Domain / Technical )
+What new skills have you gained from your previous internships ? (Comms )
+How did your contributions for the project , led to measurable improvements ? (Comms )
+In your project how did you measure user satisfaction and time metrics ? (Domain / Technical )
+How do you approach learning new skill and tools ? (Comms )
+Tell me about a project , where you collaborated with other team members ? (Domain / Technical )
+Tell me about the challenge while leading the team , which you might have faced ? (Comms )
+Tell me about the approach you used , to engage the less motivated team ? (Comms )",,,,17
+6,Virohan,virohan,Software Developer,FSD,"Tell me about your self ? (Comms )
+What Projects have you worked on ? (Comms )
+What tech stack have you used on those projects ? (Domain / Technical )
+What API have you used for your project ? (Domain / Technical )
+What challenges have you faced while working on with API ? (Domain / Technical )
+How did you solve those challenges ? (Comms )
+How did you use the flask in your project ? (Domain / Technical )
+Two coding questions at the end : 1) Implement listing functionality for a book store website 2) Implement add and delete functionality for the book website , where users can add and delete books (Domain / Technical )",,,,8
+7,Bluethink,bluethink,Junior SoftwareDeveloper,FSD,"1. What is the difference between the map and for each method in js (Domain / Technical )
+2. How many hooks have you used explain (Domain / Technical )
+3. What is use of usememo hook (Domain / Technical )
+4. Virtual dom in react (Domain / Technical )
+5. Different between sql and no sql (Domain / Technical )
+6. Different between git and GitHub (Domain / Technical )
+7. How can you optimize the performance in you website (Domain / Technical )
+8. Explain REST Api (Domain / Technical )
+9. Diff between node js and express js (Domain / Technical )
+10. How you have managed authentication in you project (Domain / Technical )
+11. How you have managed files in your project (Domain / Technical )",Aptitude Round (Aptitude ),"1. Move zeroes at the end (Domain / Technical )
+2. Create a array using the given sentence arrya must be a array of words (Domain / Technical )
+3. Merge two array alternatively (Domain / Technical )
+4.  Pattern printing (Domain / Technical )
+5. Git commands (Domain / Technical )",,17
+9,Sklz tect,sklztect,Subject Matter Coach,FSD,"What is Power BI? What are its key components? (Domain / Technical )
+What are the different versions of Power BI? (Domain / Technical )
+What is the difference between Power BI Desktop and Power BI Service? (Domain / Technical )
+Explain the key features of Power BI. (Domain / Technical )
+What are the main building blocks of Power BI? (Domain / Technical )
+What is a dashboard in Power BI? (Domain / Technical )
+What is a report in Power BI? How is it different from a dashboard? (Domain / Technical )
+What data sources can Power BI connect to? (Domain / Technical )
+How did you use power bi in your project ? (Domain / Technical )
+Excel realted questions (Domain / Technical )
+What projects have you worked on ? (Comms )
+What was your contribution in those projects ? (Comms )
+What language / tech stack have you used in those projects ? (Comms )
+What all certificatinos have you done ? (Domain / Technical )
+Questions around data science ? (Domain / Technical )
+Questions around current technical trends like AI / Chat gpt and more (Domain / Technical )",,,,16
+10,IEnergizer,ienergizer,Junior Engineer executive,FSD,"Tell me about yourself (Comms )
+About family background (Comms )
+Why do you want this job (Comms )
+Open to relocate or not (Comms )","Tell me about yourself (Comms )
+what is social media ? (Comms )
+Any 4 disadvantage of social media (Comms )
+what do you mean by customer service ? (Comms )
+how do you handle the customers? (Comms )
+Are you open to work in any shift? (Comms )
+They tell me about their company (Comms )
+what is inbound call (Domain / Technical )
+Are you comfortable to do this job (Comms )",,,13
+11,Qsix,qsix,Data Analyst,Data Analyst,"How would you write a query or DAX to swap values in a 'Gender' column where 'M' becomes 'F' and 'F' becomes 'M'? (Domain / Technical )
+Given a DOB column in the data, how would you calculate the current age of a person in years? (Domain / Technical )
+How do you extract the month from a date field in Power BI or SQL? (Domain / Technical )
+How would you extract the week number from a given date? (Domain / Technical )
+How do you extract the quarter from a date column in Power BI or SQL? (Domain / Technical )
+Write a SQL or DAX query using a CASE statement to categorize age groups (e.g., 'Teen', 'Adult', 'Senior'). (Domain / Technical )
+How would you use a CASE statement to create a new column showing 'High', 'Medium', or 'Low' based on salary ranges? (Domain / Technical )
+What’s the difference between CASE and IF in SQL and DAX? (Domain / Technical )
+How do you implement multiple conditions using a CASE statement inside a calculated column in Power BI? (Domain / Technical )",,,,9
+12,Tech Mahindra,mahindra,Associate technical Support,FSD,"What is a Network ? (Domain / Technical )
+Explain what is Ethernet ? (Domain / Technical )
+What is HTTP protocol ? (Domain / Technical )
+Tell me about what is  IP address ? (Domain / Technical )
+What is LAN WAN MAN ? (Domain / Technical )
+What is a Router ? (Domain / Technical )
+Explain TCP protocol ? (Domain / Technical )
+What is Switch ? (Domain / Technical )",,,,8
+13,Vaco Binary,vacobinary,Associate Analyst,Data Analyst,"Can you briefly introduce yourself? (Comms )
+What are your key strengths and how do they relate to this role? (Comms )
+How do you stay updated with industry trends? (Comms )
+Describe a situation where you worked in a team. (Comms )
+How do you prioritize tasks when handling multiple responsibilities? (Comms )","What are the different types of e-commerce models? Give examples. (Domain / Technical )
+What is the difference between B2B and B2C? (Domain / Technical )
+Explain any popular e-commerce platform you have used and your experience with it. (Domain / Technical )
+What factors influence your decision to make an online purchase? (Comms )
+Briefly describe what role you are applying for and your understanding of it. (Comms )","Tell us about your final-year project or any major academic project. (Comms )
+What was your specific contribution to the project? (Comms )
+What tools/technologies did you use in this project? (Domain / Technical )
+What challenges did you face while working on this project and how did you overcome them? (Comms )
+Can you explain the real-world application or relevance of your project? (Comms )",,15
+14,Dromkart,dromkart,IT Support Role,Support,"What is Power view ? (Domain / Technical )
+Types of Filters in Power BI ? (Domain / Technical )
+What is a Calculated Column? (Domain / Technical )
+Types of DAX (Data Analysis Expressions) ? (Domain / Technical )",,,,4
+15,Turqo,turqo,Backend developer intern,FSD,"Tell me a little bit about yourself and how you're relevant for the role of Django Developer at our Company ? (Comms )
+Can you elaborate on how you would implement user authentication and authorization in a Django project ? (Domain / Technical )
+Can you discuss any specific challenges you anticipate when transitioning from a JavaScript-based backend to Django, particularly in terms of ORM and database interactions? (Domain / Technical )
+Can you clarify what specific aspects of Django's ORM you find challenging, and how you would address those challenges when working with relational databases? (Domain / Technical )
+Can you provide specific challenges you foresee with Django's ORM compared to MongoDB, such as relationships, migrations, or querying, and how you would overcome them? (Domain / Technical )
+Can you describe a specific project where you implemented a novel solution to a common problem, detailing the unique features you added and the technologies you utilized? (Comms )
+Can you elaborate on the specific technologies and algorithms you used to implement the real-time recommendation engine, and how you measured its success in terms of user engagement and performance? (Domain / Technical )
+Can you discuss any specific challenges you faced during the development process, particularly with integrating these technologies, and how you overcame them? (Domain / Technical )
+Can you share how you ensured the scalability of your recommendation engine as user traffic increased, and what measures you took to maintain performance under load? (Domain / Technical )
+Can you tell me about any user feedback you received after implementing the recommendation engine and how it influenced any further enhancements or iterations of the project? (Domain / Technical )
+Can you walk me through your career progression so far, highlighting your motivations for each role and any new skills or perspectives you gained along the way? (Comms )
+project! Can you share a specific challenge you faced in coordinating between departments and how you resolved it to maintain effective communication and collaboration? (Comms )
+Can you tell me about a project where you had to collaborate with multiple departments? What was your role, and how did you ensure effective communication and cooperation among all team members? (Comms )
+How do you approach learning new skills or adapting to new tools? Can you give an example of a time when you had to quickly master a new skill for a project? (Comms )",,,,14
+16,Devstrings Technologies,devstrings,Java Developer Intern,Java Developer,"Group Discussion Round (Group Discussion )
+Topic : India vs Pakistan war (Group Discussion )
+Topic  : Traditional vs Non-traditional way of teaching (Group Discussion )
+Topic : Sports (Group Discussion )",,,,4
+17,Khatabook,khatabook,Analytics Intern,DA,"What is data cleaning in Excel, and how do you handle null and duplicate values? (Domain / Technical )
+Why shouldn’t we use mean or median to fill null values in some cases? (Domain / Technical )
+Why did you choose Excel instead of Python for data cleaning? (Domain / Technical )
+How do you calculate the percentage or proportion of duplicate and null values in a dataset? (Domain / Technical )
+Do you check for duplicates in rows or specific variables (columns)? How do you handle them? (Domain / Technical )
+After cleaning the data, what is your next step? (Domain / Technical )
+What are you trying to predict in your churn prediction model? (Domain / Technical )
+What are the steps involved in building a prediction model? (Domain / Technical )
+What is one-hot encoding? How do you decide which categorical variables to encode? (Domain / Technical )
+What machine learning algorithm and accuracy metric did you use? (Domain / Technical )
+What is the train-test split, and why is it important? (Domain / Technical )
+After training the model, how do you interpret the outcome? (Domain / Technical )
+How do you handle outliers? What is underfitting, and how can it affect your model? (Domain / Technical )
+What was the final accuracy of your prediction model? (Domain / Technical )
+When should you use a train-test split? (Domain / Technical )
+Explain linear regression in depth. When would you use it? (Domain / Technical )
+Explain logistic regression. What is it, and why do you use it? (Domain / Technical )
+Why would you choose logistic regression over other models? (Domain / Technical )
+Explain the working of logistic regression. Why do you use it, and what is the expected outcome? (Domain / Technical )
+What is target encoding, and when should it be used? (Domain / Technical )
+If your dataset contains many duplicate or null values, but the model’s accuracy is still high, what should you do? (Domain / Technical )
+What are the steps involved in data analysis, particularly data cleaning? (Domain / Technical )
+What is the difference between univariate and multivariate analysis? When and why do you use them? (Domain / Technical )
+What are precision, recall, and F1 score? Why are they important, and what do they represent? (Domain / Technical )
+In a binary classification problem (categories 0 and 1), what does the outcome represent and how do you choose the appropriate variables? (Domain / Technical )
+What techniques do you use for feature selection and model improvement? (Domain / Technical )
+Draw the backend logic or flow of your code and explain each line. (Domain / Technical )",,,,27
+18,Websphere,websphere,Software Developer Intern,FSD,"Aptitue Round (Aptitude )
+General mathematics and grammar questions (Aptitude )","Coding Round
+Leetcode easy and medium questions (Domain / Technical )
+Find duplicates in the given array ? ( coding question) (Domain / Technical )","What do you know about our company? (Comms )
+Why do you want to work with us? (Comms )",,7
+19,Logixal,logixal,Associate Software Engineer,FSD,"Tell me about your self ? (Comms )
+What all tech stacks do you know ? (Comms )
+Can you describe some key projects you worked on in your previous role or company? (Domain / Technical )
+What specific roles or responsibilities did you handle in your last project? (Domain / Technical )
+Can you explain the complete data flow in one of your recent projects—from frontend user interaction to backend processing and database operations? (Domain / Technical )
+How do you manage state and data consistency between frontend and backend? (Domain / Technical )
+How is error handling or validation implemented across different layers of your project? (Domain / Technical )
+Can you explain the concept of closures in JavaScript? (Domain / Technical )
+What are promises and async/await? How do they help with asynchronous programming (Domain / Technical )
+What are the key differences between functional and class components in React? (Domain / Technical )
+How does the useEffect hook work and what are some common use cases? (Domain / Technical )
+Can you explain the four main principles of object-oriented programming? (Domain / Technical )
+What is inheritance and how have you used it in your projects? (Domain / Technical )
+What is the difference between encapsulation and abstraction? (Domain / Technical )",,Tell me about your academic background ? (Comms ),,15
+20,Mountblue,mountblue,SDE Trainee,FSD,"DSA - Round (Domain / Technical )
+Array and String questions (Domain / Technical )
+Assignment
+Create one user access management system , with complete front end and backend with react as your front end framework and node.js as your backend , also add authentication too for your system (Domain / Technical )","AI Interview Round
+What is the difference between a compiled and an interpreted language? (Domain / Technical )
+What are variables and data types? Can you give some examples? (Domain / Technical )
+What are conditional statements and loops? How are they used in programming? (Domain / Technical )
+Explain the concept of an array. How is it different from an object or dictionary? (Domain / Technical )
+What is the difference between a stack and a queue? (Domain / Technical )
+Can you explain how a linked list works? (Domain / Technical )
+What is recursion? Can you give a simple example? (Domain / Technical )",,,12
+21,Rapido,rapido,Data Analyst,Data Analyst,"Assignment
+Write an SQL query to list the names of employees along with their department names. (Domain / Technical )
+Write an SQL query to retrieve the names of employees who joined in the last 6 months. (Domain / Technical )
+Write an SQL query to count how many employees are in each department. (Domain / Technical )
+Write an SQL query to list the names of employees who have the highest salary in each department. (Domain / Technical )
+A company’s sales (in crores) over 5 years are these , so what is the percentage increase in sales from 2019 to 2023? (Aptitude )
+Given the following pie chart shows distribution of total expenses of a company , If the total expenses were ₹2 crores, how much was spent on R&D and Operations combined? (Aptitude )
+Blood Relation questions (Aptitude )
+Basic Reasoning questions (Aptitude )","Tell me about your self ? (Comms )
+Brief Project explanation and discussion from the resume (Domain / Technical )
+Given two tables in Excel (Customers and Orders), how would you join them to get a list of customer names with their order details? (Domain / Technical )
+How do you write a SQL query to calculate the total or sum order amount from the Orders table? (Domain / Technical )
+Mean, Median related questions (Domain / Technical )
+When to use mean and median (Domain / Technical )
+Questions around Python query (Domain / Technical )
+You have customer_id, purchase_id from Customers. Write the query to find the highest, lowest, and medium purchases of customers. (Domain / Technical )
+Right Join related questions (Domain / Technical )",,,18
+22,Homeal & NXT Meal,homealnxtmeal,Junior AI Analyst,Data Analyst,"Tell me about your self ? (Comms )
+Brief discussion on projects and tech stack (Domain / Technical )
+Brief discussion on chatbots (Domain / Technical )
+Couple of questions regarding Machine Learning (Domain / Technical )",,,,4
+23,Fresh to home,freshtohome,Planning & Replenishment Analyst”,Data Analyst,"You have to build a forecasting model where if given a CP, it should be able to predict the demand. (Domain / Technical )",https://drive.google.com/file/d/18cHpBhATT-_-xTkqsCdX_i7cDdobSj-C/view?ts=6842b4c9,,,2
+24,Instaresz,instaresz,DA Intern,Data Analyst,"They need to do 3 tasks out of 5 (Domain / Technical )
+Task 1:Social Media Performance Analysis (Domain / Technical )
+Task 2:Campaign Performance Dashboard Creation (Domain / Technical )
+Task 3: Competitor Analysis & Benchmarking (Domain / Technical )
+Task 4: A/B Test Analysis & Optimization (Domain / Technical )
+Task 5: Business Impact Presentation (PPT Format) (Domain / Technical )",https://drive.google.com/file/d/1rwiSKlg59HJAeWx73fP9svarrgq4R1ji/view?usp=drive_link,,,7
+25,Interviue IO,interviueio,SDE Intern,FSD,"Telephonic Round
+Basic Javascript related questions (Domain / Technical )
+Difference between == and === (Domain / Technical )
+What is hoisting ? (Domain / Technical )
+What is scope ? (Domain / Technical )
+What are objects and methods ? (Domain / Technical )
+Polling application between teacher and student (Domain / Technical )","Assignment Round (Domain / Technical )
+Create a live pooling system with two persons (Domain / Technical )
+1. Student (Domain / Technical )
+2. Teacher (Domain / Technical )
+Teacher – Should be able to:
+Create a new poll. (Domain / Technical )
+View live polling results. (Domain / Technical )
+Ask a new question only if: (Domain / Technical )
+No question was asked before, or (Domain / Technical )
+All students have answered the current question. (Domain / Technical )
+Student – Should be able to:
+Enter their name the first time they visit. (Domain / Technical )
+The name should be saved only for that tab session. (Domain / Technical )
+Opening a new tab = new student. (Domain / Technical )
+Refreshing the same tab = keep the same name. (Domain / Technical )
+Submit an answer when the teacher asks a question. (Domain / Technical )
+See live polling results after submitting the answer. (Domain / Technical )
+Answer the question within 60 seconds. (Domain / Technical )",,,25
+26,Hexaview technologies,hexaview,Associate Software quality engineer,FSD,"AI Interview Round
+Can you tell me about yourself? (Comms )
+Have you used Jira in your projects? (Domain / Technical )
+Can you explain where and how you used Jira in your project work? (Domain / Technical )
+What were some difficulties you faced while using project management tools like Jira or Trello? (Domain / Technical )
+What are Python functions? (Domain / Technical )
+Can you give an example of a Python function you have written? (Domain / Technical )
+What is the difference between a built-in function and a user-defined function in Python? (Domain / Technical )
+How do you handle exceptions in Python functions? (Domain / Technical )
+Can you explain the concept of scope (local/global) in Python functions? (Domain / Technical )",,,,10
+27,HT Media Labs,htmedialabs,Data Analyst Intern,Data Analyst,"Assignment
+Customer Churn Analysis (Domain / Technical )
+1. How did you handle missing values in the dataset? (Domain / Technical )
+2.What methods did you use to encode categorical variables? (Domain / Technical )
+3.How did you evaluate your model's performance (e.g., accuracy, ROC-AUC)? (Domain / Technical )
+4.What visualizations did you use to analyze churn patterns? (Domain / Technical )
+Sales & Regional Insights – Technical Questions (Domain / Technical )
+1.How did you clean and preprocess the Superstore dataset? (Domain / Technical )
+2. How did you parse and handle date-related data (e.g., order date)? (Domain / Technical )
+3.What tools or libraries did you use for data aggregation and visualization (e.g., pandas, seaborn, matplotlib)? (Domain / Technical )
+4.Did you use pivot tables or groupby operations for analysis? Provide an example. (Domain / Technical )",https://docs.google.com/document/d/1wBwSEAgz8UFFd6MULUju8sqlRyKSFR2OgLDawGYgEhg/edit?tab=t.0,,,12
+28,HT Media Labs,htmedialabs,ReactJS Intern,FSD,"Assignment
+Habit Tracker – Technical Questions (Domain / Technical )
+1. How did you manage state for tracking daily habit completion? (Comms )
+2.How did you implement filtering (All vs Completed) using React state? (Domain / Technical )
+3. What approach did you use to ensure the UI is responsive across devices? (Domain / Technical )
+4. How does the createSlice function in Redux Toolkit simplify state management? (Domain / Technical )
+Blog Dashboard – Key Technical Questions (Domain / Technical )
+1. How did you fetch and display posts using JSONPlaceholder with Redux Toolkit? (Domain / Technical )
+2.How did you structure your Redux store and slices for blog post management? (Domain / Technical )
+3. How did you implement and validate the “Add Post” modal form? (Domain / Technical )
+4. If you were to deploy this app, what changes would you make to handle real authentication and backend posting? (Domain / Technical )",https://docs.google.com/document/d/1VcO97-2bqmS8HZ3iHnFBFUt1-IFDoVZV/edit,,,12
+29,HT Media Labs,htmedialabs,Node.js Intern,FSD,"Assignment
+Task 1: Book Review Management API
+1. How did you implement the POST /books/:id/reviews endpoint to link a review to a specific book while maintaining data consistency? (Domain / Technical )
+2. What techniques did you use to handle and validate incoming request data (e.g., title, author, rating) in the Book and Review models? (Domain / Technical )
+Task 2: Notes App with Authentication
+1. How did you design middleware to validate JWT tokens and ensure only authenticated users can access /notes routes? (Domain / Technical )
+2. How did you associate each note with the correct user and restrict access so that users only see their own notes? (Domain / Technical )",https://docs.google.com/document/d/1zbKaCzeeWUTyjVP4BrKAifdOfDrydKSZ/edit,,,8
+30,HT Media Labs,htmedialabs,Java intern,FSD,"Assignment
+Spring Boot – Product Management API
+1. How would you implement input validation for fields like name and price when creating a product using Spring Boot? (Domain / Technical )
+2.What is the purpose of using @RestController, @PostMapping, and @ExceptionHandler in a Spring Boot REST API? (Domain / Technical )
+Java OOP + DSA – Library Book Checkout System
+1.How would you design a Library class that tracks book checkouts per member using a HashMap<String, List<Book>>? (Domain / Technical )
+2.How do you ensure that a book cannot be issued to multiple members at once in your system? (Domain / Technical )
+3. What Java collection would you use to find the first non-repeating character in O(n) time and why? (Domain / Technical )
+4.How would you test edge cases such as empty strings, all repeating characters, or case sensitivity? (Domain / Technical )",https://docs.google.com/document/d/1XesFd1ZI2hSbG4bcKFiDBBXZ7czbtjo8-ZbtaHd9Rnw/edit?tab=t.0,,,10
+31,Spotmies,spotmies,Mern Stack Developer,FSD,Assignment,,,,1
+32,Reaidy.io,reaidyio,Mern Stack Developer,FSD,"Basic React questions (Domain / Technical )
+Basic Node questions (Domain / Technical )
+Basic MongoDB questions (Domain / Technical )
+Discussion on the resume projects (Domain / Technical )",,,,4
+33,MMF,mmf,Mern Stack Developer,FSD,"Telephonic
+Basic Introduction (Comms )
+JavaScript Questiones basic to advance level (Domain / Technical )
+Assignmnet
+Make one finance management website with admin and user panel. (Domain / Technical )",,,,5
+34,Artizence,artizence,AI Engineer - Web Scraping & Automation Intern,FSD,"Assessment
+https://drive.google.com/file/d/1aNlxMGI2ehx2drL77w4_YFJAb8qN5aOb/view",,,,2
+35,Ayna,ayna,Software Development Intern,FSD,"Assessment
+https://drive.google.com/file/d/13ZSp4tdM2l5MzWXPBsw3AX2Rm80rbFki/view?usp=sharing",,,,2
+36,Xempla,xempla,ML Interns,ML,"Assessment
+https://docs.google.com/document/d/1kLz7AhnyRN9NonhJo6enefZOzSWQ4UsvimrRa9Chumo/edit?tab=t.0",,,,2
+37,Xempla,xempla,AI Systems Intern,AI,"Assessment
+https://docs.google.com/document/d/1mpLC8HsxKRmJQbc-4QWB9VNcsikKW6YGL5A2ff0jrK0/edit?tab=t.0",,,,2
+38,MantraCare,mantracare,Full Stack Intern,FSD,Aptitude + Tech Assessment (Coding Round ),,,,1
+39,Oratrics,oratrics,Social Media Intern,DM,"Round 1 (Zoom call)
+Tell me about Yourself
+What's your Experience
+Project work briefing through Screen Sharing","Round 2(Zoom Call with Co-Founder)
+Tell me about your Experience
+Tell me about Google Ad's
+Tell me about website performance and Campagien",Assignment,,9
+40,Ethane Technologies,ethane,Digital Marketing Interns,DM,"Face to Face Interview in Noida
+Tell me about yourself?
+What is SEO?
+What is ad floating?",,,,4
+41,DIGITAL MARK HUB & THE WRITER WEB(R),digitalmarkhubthewriterwebr,SEO Intern,DM,"Telephonic Interview
+Tell me about yourself?
+What is SEO?
+What are Back Link?
+WHat are Citation",,,,5
+42,Infidigit,infidigit,Full stack developer,FSD,"Screen Reject (Resume)
+Round 1 (Telephonic round)
+Introduction of yourself
+What is HTML
+Other FSD knowledge",Task to make a website,,,6
+43,XtransMatrix,xtransmatrix,AI Operator,DA,"Round 1 (GD round+ Quiz)
+What is AI work
+what will be the future of AI and how it will impact Job","Round 2 (Personal interview)
+Tell us about yourself
+Tell me about the company","Round 3 (Personal Interview)
+Briefing of CTC
+Are they ready relocate",,9
+44,TCS,tcs,Graduate Trainee,FSD,"Round 1 (NQT Paper)
+Numerical paper
+Logical Reasoning paper
+English paper
+Coding (Optional)","Round 2 (Personal interview)
+TR round- Technical question
+MR Round- situtional question
+HR round",,,9
+45,Roxiler Systems,roxilersystems,Full Stack Developer- Trainee,FSD,"Round 1 (Assignment)
+https://drive.google.com/file/d/1GR1_yrSJgXc4vcBEjX2W_LwUFAYgLb7x/view","Round 2 (Telephonic interview)
+What is Java Script
+What projects have you worked on
+What do you know about Front end and and backend job, what skills are requiered for them.",,,6
+46,Surepass Technologies,surepass,Data Engineer Intern,DS,,,,,0
+47,CoStrategix,costrategix,Trainee DevOps Engineer,DevOP's,Rpund 1 (Screening Round),Round 2 (Assignment),"Final round
+Project related question
+Internship related question
+Question Regarding DevOp Tool, Eg: Tereform
+Asked to write a Script related question in Pen & Paper and what kind of Layer needs to be used",,7
+48,Artizence,artizence,AI Engineer - Web Scraping & Automation Intern,FSD,"Round 1 (Assignment)
+https://drive.google.com/file/d/1aNlxMGI2ehx2drL77w4_YFJAb8qN5aOb/view","Round 2 (HR)
+Tell me about your background?
+What is Automation
+What is Python Tech?",,,6
+49,x-Biz Techventures pvt ltd,xbizventures,Python Developer,"FSD, DS, DA","What is decorator
+How will you make custom exception of zero divison error
+Code on Fibonacci serirs
+Stack implementation
+What is tuple
+Define size of the stack?
+Have you ever worked on api?
+How you used fastapi in your project?",,,,8
+50,X-Biz Techventures pvt ltd,xbizventures,Full stack developer,FSD,".NET QUestions
+Python Question",,,,2
+51,IEnergizer,ienergizer,Fullstack Developer,FSD,,,,,0
+52,Surepass Technology,surepass,Python developer,DS,,,,,0
+53,Webisdom,webisdom,Backend Developer,FSD,"Tell me something about virtual dom
+Oops concepts in programming mainly about encapsulation
+Then project related questions how i create this project on what technologies
+What are middlewares with example",,,,4
+54,Stembotix,stembotix,Jr.Fullstack Developer,FSD,,,,,0
+55,SequelString,sequelstring,Tech Support,L200,"Round 1 Technical
+Python based Question
+What is SQL and how to create and extract it
+resume related question","Round 2 HR
+How will showcase the data thriugh visualisation tools (Domain / Technical )
+Situational based question (Domain / Technical )",,,7
+56,ICICI Bank I process,icicibankiprocess,MIS Exceutive,L200,Tel  me about youreslf,,,,1
+57,Webisdom,webisdom,Front End Developer,FSD,"Round 1 General
+Tell me about Youreslf (Comms )
+What Projects have you worked in (Comms )","Round 2 Tech
+What is Encapsulation (Domain / Technical )
+What is Virtual Dom (Domain / Technical )
+Explain your Projects (Domain / Technical )",,,7
+58,Webisdom,webisdom,Backend End Developer,FSD,"Round 1 General
+Tell me about Yourself (Comms )","Round 2 Tech
+Situaional Question (Domain / Technical )
+Web development qyestion (Domain / Technical )
+Explain your Projects (Domain / Technical )",,,6
+59,SequelString AI Pvt Ltd,sequelstringai,AI/ML Intern - RPA & Automation Technology,DS,"Round 1 Tech
+What is Gen AI (Domain / Technical )
+Difference between Gen AI and Rag (Domain / Technical )
+Python Class Question (Domain / Technical )
+What are POackage difference (Domain / Technical )
+WHat is SQL (Domain / Technical )
+What are Libraries (Domain / Technical )",,,,7
+60,X-Biz Techventures Private Limited,xbizventures,Data Analytics Intern,DS,"Tell me about youreslf (Comms )
+Resume Related question (Comms )
+What do you know about the company (Comms )",Assignment (Domain / Technical ),,,4
+61,Tribore AI,triboreai,Product Engineering & Management Intern,FSD,"Questions Related to Data Engineering (Domain / Technical )
+Python related Question (Domain / Technical )",,,,2
+62,Gamma Edge,gammaedge,Python Developer,FSD,"Basic introduction
+Form fill up","Technical quetions from resume
+Coding questions to solve
+List is provided output should match
+SQL question: Find the marks of student using SQL","What is Class and object
+Situational question",,8
+63,Kenn IT,kennit,Data Analyst Intern,DA,"Round 1 (Telephonic)
+Tell me about yourself (Comms )
+Is he comfortable with the job role and stippend (Comms )","Round 2 (HR)
+Tell me about your Project (Comms )
+What are your Technical kills and how long have you been using them? (Domain / Technical )
+Do you kow MySql and Power BI (Domain / Technical )",,,7
+64,KollegeApply,kollegeapply,MIS / Data Analyst,DA,"Round 1 (Telephonic)
+Tell me about yourself (Comms )
+Do you know Excel? tell me about Lookup and Pivot (Domain / Technical )
+Excel Situtaion question (Domain / Technical )
+Do you knowSQL? What are the Types of Joint (Domain / Technical )
+Showcase your Projects (Comms )","Round 2 (Tech)
+Python Live coding (Domain / Technical )",,,8
+65,Grand Ruby,grandruby,Data Analyst,DA,"Round 1 (Telephonic)
+Introduction (Comms )
+What skillsets do you possess (Domain / Technical )
+Tell me about your projects, (Domain / Technical )
+Are you comfortable with the stipend. (Comms )","Round 2 (Telephonic)
+Technical Situational based question (Domain / Technical )",,,7
+66,Finance Buddha,financebuddha,Software Engineering Intern,FSD,"Round 1 (HR and Managerial)
+Introduction (Comms )
+Project Evalution (Comms )
+JavaScript and Backend Question from Project. (Domain / Technical )
+How will you Optimize Finance Buddha Product (Domain / Technical )","Round 2 (Technical)
+In depth question about about JavaScript and ReactJS (Domain / Technical )
+Live Coding question in online compiler, from input to output. (Domain / Technical )
+By using ReactJS, how to make API call (Domain / Technical )",,,9
+67,Urban Harvest,urbanharvest,Tech Intern,FSD,"Round 1 (Technical)
+Introduction (Comms )
+DSA Question (String and count) (Domain / Technical )
+NodeJS situtional Question (Domain / Technical )
+MongoDB situtional Question (Domain / Technical )
+Object Question (Domain / Technical )","Round 2 (Technical)
+In Dept NodeJS Question (Domain / Technical )",,,8
+68,Sequelstring,sequelstring,Mernstack developer,FSD,"Round 1 (Technical)
+Introduction (Comms )
+5 React questions(Basic- Advance)
+-Whats is the use of React (Domain / Technical )
+-Probdealing (Domain / Technical )
+2 DSA Questions
+-Value swap question (Domain / Technical )
+- How to use Map (Domain / Technical )",,,,8
